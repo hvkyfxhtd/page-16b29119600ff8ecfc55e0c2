@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-586aee4d71.cqytk.cn/sitemap.xml
